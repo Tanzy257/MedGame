@@ -1,0 +1,31 @@
+
+:root{
+  --card-bg: #ffffff;
+  --muted: #6b7280;
+  --accent: #0077cc;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.4;margin:0;background:#f5f7fb;color:#111}
+.container{max-width:920px;margin:24px auto;padding:16px}
+.profile-card{display:flex;gap:16px;align-items:flex-start;padding:16px;border-radius:12px;background:var(--card-bg);box-shadow:0 8px 24px rgba(16,24,40,.06)}
+.avatar-wrap{position:relative;width:96px;height:96px;flex:0 0 96px}
+.avatar-wrap img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 6px 14px rgba(2,6,23,.08)}
+.icon-btn{position:absolute;right:-6px;bottom:-6px;border-radius:50%;border:none;background:var(--accent);color:#fff;padding:6px 8px;cursor:pointer}
+.profile-info{flex:1;min-width:0}
+.top-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.level{margin:6px 0;color:var(--muted)}
+.progress{background:#e9eef6;height:12px;border-radius:8px;overflow:hidden;margin:8px 0}
+.progress-fill{height:100%;transition:width .6s cubic-bezier(.2,.9,.2,1);background:linear-gradient(90deg,var(--accent),#00a3ff)}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.badge{background:#eef6ff;padding:6px 10px;border-radius:999px;font-size:.85rem;color:#0b3b66;box-shadow:inset 0 -1px 0 rgba(0,0,0,.02)}
+.quick-actions{display:flex;gap:12px;margin-top:12px}
+.cta{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+.muted{background:transparent;border:1px solid #e6eef9;padding:8px 12px;border-radius:8px;cursor:pointer;color:var(--muted)}
+.panel{margin-top:18px;padding:12px;border-radius:10px;background:var(--card-bg);box-shadow:0 6px 18px rgba(16,24,40,.04)}
+.achievements-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:8px}
+.achievement{padding:12px;border-radius:8px;background:#fff;border:1px solid #f1f5f9;display:flex;gap:10px;align-items:center}
+.achievement img{width:44px;height:44px;border-radius:8px;object-fit:cover}
+@media(max-width:640px){
+  .profile-card{flex-direction:row;gap:12px;padding:12px}
+  .top-row{flex-direction:column;align-items:flex-start;gap:8px}
+}

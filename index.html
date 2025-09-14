@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perfil - Med Game</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Perfil do jogador — Med Game Aventura da Saúde">
+  <meta property="og:title" content="Perfil — Med Game"/>
+  <meta property="og:description" content="Meu progresso no Med Game" />
+</head>
+<body>
+  <main class="container">
+    <section class="profile-card" aria-labelledby="profile-name">
+      <div class="avatar-wrap">
+        <img id="avatar" src="assets/default-avatar.png" alt="Avatar do jogador" loading="lazy" />
+        <button id="edit-avatar" aria-label="Editar avatar" class="icon-btn">✎</button>
+      </div>
+      <div class="profile-info">
+        <div class="top-row">
+          <h2 id="profile-name">Usuário Exemplo</h2>
+          <button id="share-btn" aria-label="Compartilhar conquista" class="primary">Compartilhar</button>
+        </div>
+        <p class="level">Nível <strong id="level">3</strong> • XP <span id="xp">450</span></p>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45" aria-label="Barra de progresso para o próximo nível">
+          <div class="progress-fill" id="progress-fill" style="width:45%"></div>
+        </div>
+        <div class="badges" aria-live="polite" id="badges">
+          <!-- Badges serão injetadas aqui -->
+        </div>
+
+        <div class="quick-actions">
+          <button id="continue-btn" class="cta">Continuar Jogo</button>
+          <button id="history-btn" class="muted">Histórico</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Estatísticas</h3>
+      <ul>
+        <li>Partidas: <span id="matches">12</span></li>
+        <li>Acertos: <span id="correct">98</span></li>
+        <li>Erros: <span id="wrong">12</span></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h3>Conquistas</h3>
+      <div id="achievements" class="achievements-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <input type="file" id="file-input" accept="image/*" style="display:none" />
+
+  <script src="register-sw.js"></script>
+  <script src="profile.js"></script>
+</body>
+</html>
